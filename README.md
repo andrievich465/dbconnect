@@ -10,7 +10,25 @@ Connectors to FRCDB (MySQL via pyodbc) and Trino (JDBC via jaydebeapi).
 
 ## Install
 
-    pip install -e ".[dev]"
+```bash
+pip install git+[https://github.com/andrievich465/dbconnect.git@v0.1.0](https://github.com/andrievich465/dbconnect.git@v0.1.0)
+```
+
+В Jupyter:
+
+```python
+%pip install git+[https://github.com/andrievich465/dbconnect.git@v0.1.0](https://github.com/andrievich465/dbconnect.git@v0.1.0)
+```
+
+## Development
+
+```bash
+git clone [https://github.com/andrievich465/dbconnect.git](https://github.com/andrievich465/dbconnect.git)
+cd dbconnect
+python -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
+pytest
+```
 
 ## Configure
 
